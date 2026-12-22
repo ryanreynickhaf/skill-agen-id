@@ -1,0 +1,24 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Hasil kerja lokal pengguna skill (jangan ikut terbit)
+hasil/
+output/
+*.log
+
+# Rahasia dan kredensial
+.env
+.env.*
+*.pem
+*.key
+
+# Sementara
+tmp/
+temp/
